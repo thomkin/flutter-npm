@@ -1,0 +1,21 @@
+{
+  "name": "flutter-npm",
+  "version": "3.38.7",
+  "description": "This install the flutter envronment to the project so that we can use it in a specific version and maybe config",
+  "scripts": {
+    "postinstall": "bun run install.ts",
+    "flutter": "export PATH=$(pwd)/bin:$PATH && flutter"
+  },
+  "bin": {
+    "flutter-local": "export PATH=$(pwd)/bin:$PATH && ./bin/flutter",
+    "dart": "dart"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.28.0",
+  "devDependencies": {
+    "@types/bun": "^1.3.6",
+    "bun": "^1.3.6"
+  }
+}
