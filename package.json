@@ -6,10 +6,6 @@
     "postinstall": "bun run install.ts",
     "flutter": "export PATH=$(pwd)/bin:$PATH && flutter"
   },
-  "bin": {
-    "flutter-local": "export PATH=$(pwd)/bin:$PATH && ./bin/flutter",
-    "dart": "dart"
-  },
   "keywords": [],
   "author": "",
   "license": "ISC",
